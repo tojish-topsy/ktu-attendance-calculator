@@ -36,7 +36,7 @@ Fast & Private: Runs completely offline with zero ads, no login, no data collect
 
 How to Install the APK
 
-Download the .apk file (app-debug.apk) from this repository.
+Download the .apk file (KTU Attendance.apk) from this repository.
 
 Open the downloaded file on your Android phone.
 
