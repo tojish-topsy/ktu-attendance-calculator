@@ -1,6 +1,4 @@
 KTU Attendance & Marks Calculator (Android App)
-<img width="540" height="1034" alt="WhatsApp Image 2027-01-01 at 21 14 28" src="https://github.com/user-attachments/assets/04c8fd82-f4d4-4705-98e2-3e504013c628" />
-
 
 A lightweight, 100% offline Android app built specifically for KTU (APJ Abdul Kalam Technological University) 2024 Scheme students to calculate attendance percentage, estimate internal marks out of 5, and plan target attendance instantly.
 
