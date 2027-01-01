@@ -1,6 +1,6 @@
 # KTU Attendance & Marks Calculator (Android App)
 
-![KTU 2024 Scheme Attendance and Internal Marks Calculator Android App](https://githubusercontent.com)
+<img width="540" height="1034" alt="KTU 2024 Scheme Attendance and Internal Marks Calculator Android App" src="https://github.com/user-attachments/assets/a423dd89-c21c-4ef4-b889-0143dc152708" />(https://githubusercontent.com)
 
 An offline Android utility designed for APJ Abdul Kalam Technological University (KTU) 2024 Scheme students to check attendance percentages, internal marks out of 5, and safe skip counts.
 
